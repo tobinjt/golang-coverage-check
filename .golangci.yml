@@ -1,0 +1,11 @@
+version: "2"
+
+# TODO: enable when ready to fix the inevitable warnings.
+# linters:
+#   enable:
+#     - gocritic
+#     - revive
+
+formatters:
+  enable:
+    - goimports
